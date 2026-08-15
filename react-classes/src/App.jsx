@@ -2,6 +2,7 @@ import {useState} from 'react';
 import Counter from './counter';
 import Toggle from './Toggle';
 import User from './user';
+import multiCondition from './multiCondition';
 import Condition from './condition';
 function App(){
   const [fruit, setFruit]=useState('Apple');
@@ -17,6 +18,7 @@ function App(){
       <Toggle />
       <User />
       <Condition />
+      <multiCondition />
     </div>
     
   )
